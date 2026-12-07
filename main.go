@@ -30,7 +30,7 @@ func main() {
 		accountSid := os.Getenv("TWILIO_ACCOUNT_SID")
 		authToken := os.Getenv("TWILIO_AUTH_TOKEN")
 
-		client := twilio.NewRestClientWithParams(twilio.RestClientParams{
+		client := twilio.NewRestClientWithParams(twilio.ClientParams{
 			Username: accountSid,
 			Password: authToken,
 		})
@@ -40,7 +40,7 @@ func main() {
 		params.SetFrom(os.Getenv("TWILIO_PHONE_NUMBER"))
 		params.SetBody(sms.Body)
 
-		resp, err := client.ApiV2010.CreateMessage(params)
+		resp, err := client.Api.CreateMessage(params)
 		if err != nil {
 			fmt.Println(err.Error())
 			err = nil

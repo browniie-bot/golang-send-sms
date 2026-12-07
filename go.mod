@@ -1,15 +1,16 @@
 module github.com/B3ns44d/send-sms
 
-go 1.17
+go 1.19
 
 require (
 	github.com/gofiber/fiber/v2 v2.23.0
 	github.com/joho/godotenv v1.4.0
-	github.com/twilio/twilio-go v0.19.0
+	github.com/twilio/twilio-go v1.34.0
 )
 
 require (
 	github.com/andybalholm/brotli v1.0.4 // indirect
+	github.com/golang-jwt/jwt/v5 v5.2.2 // indirect
 	github.com/golang/mock v1.6.0 // indirect
 	github.com/klauspost/compress v1.15.0 // indirect
 	github.com/pkg/errors v0.9.1 // indirect
